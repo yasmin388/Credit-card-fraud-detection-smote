@@ -10,4 +10,4 @@ The dataset is highly imbalanced (0.172% fraud), so I used SMOTE + Logistic Regr
 - Reduced False Positives from 600+ to 142
 
 ## Tech Stack
-Python Pandas Scikit-learn Imblearn Matplotlib
+Python Pandas Scikit-learn Imbalanced_learn Matplotlib
